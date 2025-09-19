@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Calculator Palette -->
+    <color name="calculator_background">#2C3E50</color> <!-- Dark Slate Blue/Gray -->
+    <color name="display_background">#34495E</color> <!-- Wet Asphalt (Darker than background for contrast) -->
+    <color name="display_text_color">#ECF0F1</color> <!-- Clouds (Light Gray/White) -->
+
+    <color name="number_button_background">#95A5A6</color> <!-- Concrete (Medium Gray) -->
+    <color name="number_button_text_color">#2C3E50</color> <!-- Dark Slate Blue/Gray (for text on number buttons) -->
+
+    <color name="operator_button_background">#E67E22</color> <!-- Carrot (Orange) -->
+    <color name="operator_button_text_color">#FFFFFF</color> <!-- White -->
+
+    <color name="equals_button_background">#2ECC71</color> <!-- Emerald (Green) -->
+    <color name="equals_button_text_color">#FFFFFF</color> <!-- White -->
+
+    <color name="clear_button_background">#BDC3C7</color> <!-- Silver -->
+    <color name="clear_button_text_color">#2C3E50</color> <!-- Dark Slate Blue/Gray -->
+</resources>
